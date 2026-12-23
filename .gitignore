@@ -1,0 +1,18 @@
+# Local configuration and secrets; only publish the blank template.
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Python/Node environments and generated application records.
+**/__pycache__/
+.pytest_cache/
+*.py[cod]
+.venv/
+.tools/
+backend/data/
+*.sqlite3
+*.sqlite3-*
+frontend/node_modules/
+frontend/dist/
