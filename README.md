@@ -2,6 +2,8 @@
 
 **Practical Technical Assessment — First round**
 
+[Run locally](#start-locally-on-windows) · [Architecture diagrams](#architecture-at-a-glance) · [Recruiting demo](#core-assessment-demo-job-description-to-hr-decision) · [Improvements](#what-i-would-improve-next)
+
 ## Core problem
 
 Build a local HRMS with essential HR workflows. The main assessment task is to make resume screening faster and easier to verify: HR creates a **Job Description (JD)** with explicit requirements, uploads a candidate’s PDF or DOCX resume, and reviews a concise AI comparison backed by quotes from the document. **HR makes and records the decision; the AI does not rank candidates or change their status.**
@@ -229,3 +231,5 @@ npm.cmd run build
 ```
 
 Automated tests use synthetic resumes and a mocked Gemini response. Supported formats are text-based PDF (up to 40 pages) and DOCX, up to 8 MB. Legacy `.doc`, encrypted PDFs, and OCR are not supported. The application stores extracted resume text, optional candidate email, reviews, and status history in `backend/data/hrms.sqlite3`; original uploaded files are not retained. This is a single-workspace, loopback-only demo, not a production deployment. Backups, granular roles, public hosting, and retention tooling are out of scope.
+#   T e l e n t D e s k  
+ 
